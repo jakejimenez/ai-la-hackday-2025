@@ -40,7 +40,7 @@ _llm: Optional[Llama] = None
 _gemini_model: Optional[genai.GenerativeModel] = None
 
 # Hardcoded Gemini API key per request; environment variable GEMINI_API_KEY can override.
-GEMINI_KEY_FALLBACK = "AIzaSyB_ZtgTNIaywzAVtdKOpjAmxwZRqKGbrxs"
+GEMINI_KEY_FALLBACK = "X"
 
 
 def _ensure_models_loaded() -> Tuple[Model, Llama]:
